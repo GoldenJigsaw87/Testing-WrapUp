@@ -1,0 +1,9 @@
+{
+    "scripts":{
+        "start": "node main.js"
+    },
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "express": "^4.21.1"
+  }
+}
